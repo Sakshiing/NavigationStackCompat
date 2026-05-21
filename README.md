@@ -52,7 +52,7 @@ Add the package dependency in Xcode:
 ```swift
 dependencies: [
     .package(
-        url: "https://github.com/YOUR_USERNAME/NavigationStackCompat.git",
+        url: "https://github.com/Sakshiing/NavigationStackCompat.git",
         from: "1.0.0"
     )
 ]
